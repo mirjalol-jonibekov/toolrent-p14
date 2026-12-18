@@ -48,3 +48,7 @@ HTML, CSS, Vanilla JS, Netlify Functions, Netlify Blobs, Node.js built-in fs/cry
 ## Buyurtmalarni saqlash
 Netlify Blobs → `toolrent-orders` store → `products_info.json` key.
 Har bir buyurtma shu JSON ichidagi `orders` massiviga qo‘shiladi. Admin ro‘yxati ham, statusni tasdiqlash/rad etish ham aynan shu JSON yozuvini o‘qiydi va yangilaydi. Eski versiyadagi `orders/*.json` yozuvlari birinchi o‘qishda avtomatik import qilinadi.
+
+## Git Workflow & Verification
+- Branch: feature/booking-validation-rule merged into main via Pull Request.
+- Security note: update private/users.txt credentials before production use.
