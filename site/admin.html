@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOOLRENT — Admin Console</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/admin.css"><script defer src="js/admin.js"></script>
+</head>
+<body>
+<div class="login-shell" id="login-view">
+  <div class="login-brand"><span class="brand-mark">T</span><span>TOOL<span>RENT</span></span><small>ADMIN CONSOLE</small></div>
+  <section class="login-card">
+    <div class="login-icon">↗</div><p class="overline">SECURE ACCESS</p><h1>Xush kelibsiz</h1>
+    <p class="sub">Ijara buyurtmalari va uskunalarni boshqarish uchun tizimga kiring.</p>
+    <form id="login-form">
+      <label>Foydalanuvchi nomi<input name="username" placeholder="Loginni kiriting" autocomplete="username" required></label>
+      <label>Parol<input name="password" type="password" placeholder="Parolni kiriting" autocomplete="current-password" required></label>
+      <p class="error" id="login-error"></p>
+      <button class="sign-in" type="submit">Kirish <span>→</span></button>
+    </form>
+    <p class="secure-note"><span>●</span> Himoyalangan admin paneli</p>
+  </section>
+  <p class="login-foot">TOOLRENT · EQUIPMENT RENTAL MANAGEMENT</p>
+</div>
+
+<div class="app-shell hidden" id="dashboard-view">
+  <aside class="sidebar">
+    <a class="side-brand" href="index.html"><span class="brand-mark">T</span><span>TOOL<span>RENT</span><small>ADMIN CONSOLE</small></span></a>
+    <div class="side-label">ISH MAYDONI</div>
+    <a class="side-link active" href="#orders"><span>▦</span> Buyurtmalar <i id="side-pending">0</i></a>
+    <a class="side-link" href="index.html"><span>↗</span> Saytni ko‘rish</a>
+    <div class="side-bottom"><div class="profile"><div class="avatar">A</div><div><b>Administrator</b><small>Admin hisobi</small></div></div><button id="logout-btn" class="logout">↪ Chiqish</button></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><div><span class="crumb">Boshqaruv</span><b>/ Buyurtmalar</b></div><div class="top-actions"><span class="live-dot">● Tizim faol</span><button id="refresh-btn" class="refresh">↻ Yangilash</button></div></header>
+    <div class="content">
+      <div class="page-heading"><div><p class="overline">UMUMIY KO‘RINISH</p><h1>Buyurtmalar</h1><p class="sub">Kelgan ijara buyurtmalarini boshqaring.</p></div><span class="date-chip" id="today-label">TOOLRENT ADMIN</span></div>
+      <section class="stat-grid">
+        <article class="stat-card"><div class="stat-top"><span>Jami buyurtmalar</span><b class="stat-icon">▦</b></div><strong id="stat-total">0</strong><small>Barcha yuborilgan so‘rovlar</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Kutilmoqda</span><b class="stat-icon amber">◷</b></div><strong id="stat-pending">0</strong><small>Ko‘rib chiqishingiz kutilmoqda</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Tasdiqlangan</span><b class="stat-icon green">✓</b></div><strong id="stat-approved">0</strong><small>Tasdiqlangan buyurtmalar</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Rad etilgan</span><b class="stat-icon red">×</b></div><strong id="stat-rejected">0</strong><small>Rad qilingan buyurtmalar</small></article>
+      </section>
+      <section class="orders-panel" id="orders">
+        <div class="panel-heading"><div><h2>So‘nggi buyurtmalar</h2><p>Mijoz so‘rovlarini ko‘rib chiqing va holatini yangilang.</p></div><span class="count-pill" id="orders-count">0 ta buyurtma</span></div>
+        <div class="table-head"><span>BUYURTMA / MIJOZ</span><span>IJARA TAFSILOTLARI</span><span>SUMMA</span><span>HOLAT / AMAL</span></div>
+        <div class="storage-note">Saqlash joyi: <b>products_info.json</b> · Netlify Blobs</div><div id="admin-orders" class="orders-list"><div class="loading">Buyurtmalar yuklanmoqda…</div></div>
+      </section>
+      <footer class="dashboard-foot">TOOLRENT ADMIN PANELI <span>·</span> Himoyalangan boshqaruv</footer>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+</body></html>

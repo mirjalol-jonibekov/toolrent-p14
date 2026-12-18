@@ -1,0 +1,2 @@
+# One account per line: username:password
+admin:admin
